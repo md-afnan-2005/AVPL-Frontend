@@ -1,0 +1,40 @@
+.page-wrapper {
+    padding: 30px;
+}
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.header-title {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.btn-secondary {
+    background-color: #475569;
+    color: white;
+    padding: 10px 16px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-secondary:hover {
+    background-color: #334155;
+}
+
+.link-btn {
+    text-decoration: none;
+    background: #2563eb;
+    color: #fff;
+    padding: 10px 14px;
+    border-radius: 6px;
+}
+
+.link-btn:hover {
+    background: #1d4ed8;
+}

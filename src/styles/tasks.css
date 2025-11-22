@@ -1,0 +1,39 @@
+.tasks-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.task-card {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    transition: 0.3s ease;
+}
+
+.task-card:hover {
+    transform: translateY(-3px);
+}
+
+.task-title {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.task-desc {
+    color: #374151;
+    margin-bottom: 12px;
+}
+
+.edit-link {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.edit-link:hover {
+    text-decoration: underline;
+}
